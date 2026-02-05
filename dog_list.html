@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Список собак</title>
+</head>
+<body>
+    {% for dog in dogs %}
+        <h2><a href="{% url 'dog_detail' dog.pk %}">{{ dog.name }} ({{ dog.breed }})</a></h2>
+    {% endfor %}
+</body>
+</html>
